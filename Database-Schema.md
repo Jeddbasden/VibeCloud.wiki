@@ -36,3 +36,4 @@
 | songId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 | comment | string | not null |
+
