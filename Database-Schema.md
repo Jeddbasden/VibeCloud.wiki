@@ -22,7 +22,6 @@
 | Column Name | Data Type | Details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
-| songId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 | title | string | not null |
 | songUrl | string | not null |
