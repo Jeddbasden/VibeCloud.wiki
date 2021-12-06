@@ -37,3 +37,4 @@
 | userId | integer | not null, foreign key |
 | comment | string | not null |
 
+![Database Schema](https://github.com/Jeddbasden/VibeCloud/blob/main/frontend/db-diagram.png.png)
