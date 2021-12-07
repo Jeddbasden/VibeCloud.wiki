@@ -23,6 +23,7 @@
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
 | userId | integer | not null, foreign key |
+| albumId | integer | nullable |
 | title | string | not null |
 | songUrl | string | not null |
 | imageUrl | string | not null |
