@@ -1,1 +1,0 @@
-![](https://github.com/Jeddbasden/VibeCloud/blob/main/frontend/public/vibecloud.png?raw=true)
